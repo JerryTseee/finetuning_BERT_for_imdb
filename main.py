@@ -7,6 +7,7 @@ model = BertForSequenceClassification.from_pretrained("bert-base-uncased")
 # 加载数据集
 dataset = load_dataset("imdb")
 
+
 # 设置训练参数
 training_args = TrainingArguments(
     output_dir="./results",
